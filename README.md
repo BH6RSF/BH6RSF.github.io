@@ -8,6 +8,7 @@
 - 📝 文章用 Markdown 写在 `js/posts.js` 中，JS 动态渲染
 - 🌙 暗色 / 亮色主题一键切换（记忆选择，跟随系统偏好）
 - 🎮 小游戏中心：贪吃蛇 / 2048 / 赛车 / 数独 / Windows XP 风格扫雷 / 俄罗斯方块（街机·GB 双皮肤）
+- 📐 几何画板：欧式几何构造、关系判定、函数调用、实时函数图像与解析几何
 - 🏷️ 标签云 + 标签过滤 + 文章分页
 - 📖 上一篇 / 下一篇导航
 - 💬 giscus 评论（基于 GitHub Discussions，可配置）
@@ -21,6 +22,8 @@ blog/
 ├── post.html           # 文章详情页（?id=xxx）
 ├── about.html          # 关于我
 ├── friends.html        # 友情链接
+├── games.html          # 游戏中心
+├── geometry-board.html # 几何画板（单文件 Canvas 应用）
 ├── css/
 │   └── style.css       # 全部样式（主题变量驱动）
 ├── js/

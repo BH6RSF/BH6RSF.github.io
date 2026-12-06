@@ -2419,3 +2419,21 @@ a.tag:hover {
   .ms-top { padding-bottom: 5px; }
   .ms-board { max-width: 100%; border-width: 2px; }
 }
+
+/* ---------- 几何画板入口：导航项增加后的小屏适配 ---------- */
+@media (max-width: 640px) {
+  .nav-inner {
+    height: auto;
+    min-height: 60px;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 8px 12px;
+  }
+  .nav-links { gap: 10px; margin-left: auto; }
+  .nav-links a { font-size: 0.82rem; }
+}
+
+@media (max-width: 420px) {
+  .nav-links { width: 100%; justify-content: space-between; }
+  .nav-links a { font-size: 0.78rem; }
+}
